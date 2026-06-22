@@ -30,7 +30,7 @@ class _SplashScreenState extends State<SplashScreen>
   }
 
   Future<void> _navigate() async {
-    await Future.delayed(const Duration(milliseconds: 1600));
+    await Future.delayed(const Duration(milliseconds: 3000));
     if (!mounted) return;
     Navigator.of(context).pushReplacement(
       PageRouteBuilder(
