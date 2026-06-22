@@ -6,7 +6,7 @@ Tap "New Quote", get a new quote. Simple as that — but done with care.
 
 ## ✨ Features
 
-- 🌐 Fetches live, real quotes from the [ZenQuotes API](https://zenquotes.io) — different every time
+- 🌐 Fetches live, real quotes from the [dummyJSON API](https://dummyjson.com/quotes/random) — different every time
 - 🎞️ Smooth fade + slide transition between quotes so the screen never feels like it jumps
 - 📋 "Copy Quote" button — copies the quote and author to your clipboard instantly
 - 🌗 Light, dark, and system theme modes — preference is saved and remembered
@@ -18,7 +18,7 @@ Tap "New Quote", get a new quote. Simple as that — but done with care.
 - [Flutter](https://flutter.dev) & Dart
 - [`http`](https://pub.dev/packages/http) for API calls
 - [`shared_preferences`](https://pub.dev/packages/shared_preferences) for theme persistence
-- [ZenQuotes API](https://zenquotes.io) — free, no key required
+- [dummyJSON API](https://dummyjson.com/quotes) — free, no key required
 
 ## 📂 Project Structure
 
@@ -57,7 +57,7 @@ flutter run
 
 ## 🙌 Acknowledgements
 
-Thanks to [CodeAlpha](https://www.codealpha.tech) for the project brief, and [ZenQuotes](https://zenquotes.io) for the free quotes API.
+Thanks to [CodeAlpha](https://www.codealpha.tech) for the project brief, and [Dummy JSON](https://dummyjson.com/quotes) for the free quotes API.
 
 ---
 
